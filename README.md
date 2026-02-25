@@ -5,4 +5,3 @@ Programa que lê dois números e calcula:
 - média
 - maior e menor valor
 - verifica se são iguais
-- 
